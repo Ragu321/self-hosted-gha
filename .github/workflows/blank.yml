@@ -1,10 +1,12 @@
 name: selfhosted runners
 on:
-  workflow_dispatch: 
+  push: 
 jobs:
-  self-hosted:
-  runs-on: self
-  steps:
+  selfhosted:
+    runs-on: self-hosted
+    steps:
+    - name: self-hosted-runners
+      run: echo "run self-hosted-runners" 
     
 
       
