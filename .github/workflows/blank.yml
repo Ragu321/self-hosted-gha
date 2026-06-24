@@ -6,7 +6,7 @@ jobs:
     runs-on: self-hosted
     steps:
     - name: self-hosted-runners
-      run: echo "run self-hosted-runners" 
+      run: echo "run self-hosted-runnersi" 
     
 
       
