@@ -1,0 +1,10 @@
+name: selfhosted runners
+on:
+  workflow_dispatch: 
+jobs:
+  self-hosted:
+  runs-on: self
+  steps:
+    
+
+      
